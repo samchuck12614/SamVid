@@ -57,7 +57,8 @@
 
 <!-- Upload screenshots to the repo (e.g. /screenshots) and link them here -->
 ![Editor](editor.png)
-
+![Editor](Ai_Shorts00.png)
+![Editor](Ai_Studio00.png)
 ---
 
 ## 💻 System Requirements
