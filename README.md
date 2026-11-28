@@ -119,7 +119,7 @@ Finished videos, settings and cache are stored in `%LOCALAPPDATA%\SamVid` (paste
 
 ## 🔑 Activation
 
-The app asks for an activation key on first launch. Send your **Machine ID** (shown in the activation window) to receive your key.
+The app asks for an activation key on first launch. Send your **Machine ID** (shown in the activation window) to receive your key (**Lifetime Free for 50 users**).
 
 📧 **mazadiqbal85@gmail.com**
 
