@@ -1,6 +1,6 @@
 <div align="center">
 
-![Editor](logo.png)
+![Logo](logo.png)
 # SamVid – AI video editor for Windows.
 
 **Tool perfection for Automation**
