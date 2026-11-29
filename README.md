@@ -76,15 +76,15 @@ Turn a script into a video with AI voiceover, auto-captions (Whisper), stock foo
 ---
 
 ## 📸 Screenshots
-**Editor**
-![Editor](editor.png)
-| AI Studio | AI Builder |
-|:---:|:---:|
-| ![AI Studio](Ai_Studio00.png) | ![AI Builder](ai-builder.png) |
-
----
 **AI Shorts**
 ![AI Shorts](Ai_Shorts00.png)
+
+| AI Studio | Editor |
+|:---:|:---:|
+| ![AI Studio](Ai_Studio00.png) | ![Editor](editor.png) |
+
+---
+
 
 ## 💻 System Requirements
 
