@@ -3,6 +3,6 @@
   "update_type": "full",
   "release_date": "2026-11-29",
   "release_notes": "New installer, Ollama start/stop buttons, and a self-updating Shorts downloader. Download SamVid_Setup_1.0.2.exe.",
-  "download_url": "https://github.com/samchuck12614/SamVideoEditor-Updates/releases/latest",
+  "download_url": "https://github.com/samchuck12614/SamVid/releases/latest",
   "min_required_version": "1.0.0"
 }
