@@ -7,7 +7,7 @@
 
 Turn a script into a video with AI voiceover, auto-captions (Whisper), stock footage, and AI Shorts. Works offline with Ollama. Create short-form clips for YouTube Shorts, Reels, and TikTok.
 
-[![Download](https://img.shields.io/badge/Download-Latest%20Release-2563EB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/samchuck12614/SamVideoEditor-Updates/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Latest%20Release-2563EB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/samchuck12614/SamVid/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-lightgrey?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Activation%20required-orange?style=for-the-badge)
 
@@ -17,7 +17,7 @@ Turn a script into a video with AI voiceover, auto-captions (Whisper), stock foo
 
 ## ⬇️ Installation
 
-1. Open the **[Releases page](https://github.com/samchuck12614/SamVideoEditor-Updates/releases/latest)**.
+1. Open the **[Releases page](https://github.com/samchuck12614/SamVid/releases/latest)**.
 2. Download **`SamVid_Setup_x.x.x.exe`**.
 3. Run the installer and follow the steps. No administrator rights are needed.
 4. On the **AI features** page you can choose to:
@@ -161,13 +161,13 @@ Use *Windows Settings → Apps → SamVid*. The uninstaller asks whether to also
 
 ## 🔄 Updates
 
-The app checks this repository for new versions automatically. Download the latest installer from the [Releases](https://github.com/samchuck12614/SamVideoEditor-Updates/releases) page — the changelog is listed with every release.
+The app checks this repository for new versions automatically. Download the latest installer from the [Releases](https://github.com/samchuck12614/SamVid/releases) page — the changelog is listed with every release.
 
 ---
 
 ## 📬 Support
 
-Found a bug or have an idea? Open an [Issue](https://github.com/samchuck12614/SamVideoEditor-Updates/issues) or email **mazadiqbal85@gmail.com**.
+Found a bug or have an idea? Open an [Issue](https://github.com/samchuck12614/SamVid/issues) or email **mazadiqbal85@gmail.com**.
 
 ---
 
