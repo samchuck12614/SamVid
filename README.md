@@ -2,9 +2,9 @@
 
 # 🎬 Sam Video Editor
 
-**AI Automation Studio for Windows**
+**SamVid – AI video editor for Windows.**
 
-Turn a script, a topic or a set of images into a finished video — with AI voiceover, stock footage and automatic captions. Create short-form clips for YouTube Shorts, Reels and TikTok.
+Turn a script into a video with AI voiceover, auto captions (Whisper), stock footage, and AI Shorts. Works offline with Ollama. Create short-form clips for YouTube Shorts, Reels, and TikTok.
 
 [![Download](https://img.shields.io/badge/Download-Latest%20Release-2563EB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/samchuck12614/SamVideoEditor-Updates/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-lightgrey?style=for-the-badge)
