@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SamVid – AI Video Editor for Windows | Script to Video, AI Voiceover &amp; Auto Captions</title>
+<meta name="description" content="SamVid is an AI video editor for Windows. Turn a script into a finished video with AI voiceover, stock footage, Whisper auto captions and AI Shorts. Runs scripts locally with Ollama.">
+<link rel="canonical" href="https://samchuck12614.github.io/SamVideoEditor-Updates/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4f46e5">
+<!-- Google Search Console: paste your verification tag here, e.g. <meta name="google-site-verification" content="XXXX"> -->
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SamVid">
+<meta property="og:title" content="SamVid – AI Video Editor for Windows">
+<meta property="og:description" content="Script to video in one click: AI voiceover, stock footage, auto captions and AI Shorts. Works with local AI through Ollama.">
+<meta property="og:url" content="https://samchuck12614.github.io/SamVideoEditor-Updates/">
+<meta property="og:image" content="https://samchuck12614.github.io/SamVideoEditor-Updates/editor.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SamVid – AI Video Editor for Windows">
+<meta name="twitter:description" content="Script to video in one click: AI voiceover, stock footage, auto captions and AI Shorts.">
+<meta name="twitter:image" content="https://samchuck12614.github.io/SamVideoEditor-Updates/editor.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SamVid",
+  "alternateName": "Sam Video Editor",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "description": "AI video editor for Windows: script to video, AI voiceover, stock footage, Whisper auto captions and AI Shorts, with local AI scripting through Ollama.",
+  "url": "https://samchuck12614.github.io/SamVideoEditor-Updates/",
+  "downloadUrl": "https://github.com/samchuck12614/SamVideoEditor-Updates/releases/latest",
+  "image": "https://samchuck12614.github.io/SamVideoEditor-Updates/editor.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What is SamVid?","acceptedAnswer":{"@type":"Answer","text":"SamVid is a Windows desktop app that turns a script or a set of images into a finished video with AI voiceover, stock footage and automatic captions."}},
+    {"@type":"Question","name":"Does SamVid need an internet connection?","acceptedAnswer":{"@type":"Answer","text":"Internet is needed for setup, AI voiceover, stock media and the first caption run. AI script writing runs locally through Ollama."}},
+    {"@type":"Question","name":"Which Windows versions are supported?","acceptedAnswer":{"@type":"Answer","text":"Windows 10 and Windows 11, 64-bit. 8 GB RAM is the minimum and 16 GB is recommended."}},
+    {"@type":"Question","name":"Why does Windows show a SmartScreen warning?","acceptedAnswer":{"@type":"Answer","text":"The installer is not code-signed yet. Click More info, then Run anyway."}},
+    {"@type":"Question","name":"Do I need a GPU?","acceptedAnswer":{"@type":"Answer","text":"No. An NVIDIA GPU makes rendering and local AI faster, but CPU rendering is supported."}}
+  ]
+}
+</script>
+
+<style>
+:root{
+  --bg:#ffffff; --bg2:#f5f6fb; --text:#111827; --muted:#5b6475; --line:#e3e6ef;
+  --brand:#4f46e5; --brand-d:#3730a3; --accent:#06b6d4; --card:#ffffff; --shadow:0 10px 30px rgba(30,30,80,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0d1020; --bg2:#141832; --text:#eef0fa; --muted:#a3abc4; --line:#262c4d; --card:#161a36; --shadow:0 10px 30px rgba(0,0,0,.4); --brand:#7c7bff; --brand-d:#a5a4ff; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--text);text-decoration:none}
+.logo span{color:var(--brand)}
+.nav nav a{margin-left:22px;color:var(--muted);text-decoration:none;font-size:15px}
+.nav nav a:hover{color:var(--text)}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px;border:1px solid transparent}
+.btn.primary{background:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-d)}
+.btn.ghost{border-color:var(--line);color:var(--text);background:var(--card)}
+.btn.ghost:hover{border-color:var(--brand)}
+.hero{padding:72px 0 40px;text-align:center;background:radial-gradient(900px 380px at 50% -10%,color-mix(in srgb,var(--brand) 18%,transparent),transparent)}
+.hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.1;letter-spacing:-.03em;margin:0 0 18px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{max-width:680px;margin:0 auto 28px;color:var(--muted);font-size:19px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.meta{margin-top:14px;color:var(--muted);font-size:14px}
+.shot{margin:44px auto 0;max-width:900px;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;background:var(--card)}
+.shot img{display:block;width:100%;height:auto}
+section{padding:64px 0}
+section.alt{background:var(--bg2)}
+h2{font-size:clamp(26px,3.6vw,36px);letter-spacing:-.02em;margin:0 0 10px;text-align:center}
+.sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:15.5px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 22px 66px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:20px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps b{display:block;margin-bottom:4px}
+.steps span{color:var(--muted);font-size:15.5px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow);display:block}
+.shots figcaption{text-align:center;color:var(--muted);font-size:14px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15.5px}
+th{background:var(--bg2);color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0;color:var(--muted)}
+.final{text-align:center}
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+@media (max-width:640px){.nav nav a.hide-m{display:none}.hero{padding-top:48px}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Sam<span>Vid</span></a>
+    <nav aria-label="Main">
+      <a class="hide-m" href="#features">Features</a>
+      <a class="hide-m" href="#how">How it works</a>
+      <a class="hide-m" href="#faq">FAQ</a>
+      <a href="https://github.com/samchuck12614/SamVideoEditor-Updates/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>The <em>AI video editor</em> for Windows</h1>
+      <p class="lead">Turn a script into a finished video in one click: AI voiceover, stock footage, automatic captions and short-form clips for YouTube Shorts, Reels and TikTok.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/samchuck12614/SamVideoEditor-Updates/releases/latest">⬇ Download for Windows</a>
+        <a class="btn ghost" href="#features">See features</a>
+      </div>
+      <p class="meta">Windows 10 / 11 (64-bit) · Installer includes Ollama setup · Activation key required</p>
+      <div class="shot"><img src="editor.png" alt="SamVid AI video editor main window on Windows" width="1200" height="750" fetchpriority="high"></div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Everything you need to make videos with AI</h2>
+      <p class="sub">One desktop app for scripting, voiceover, footage, captions and rendering.</p>
+      <div class="grid">
+        <article class="card"><h3>🤖 AI Studio</h3><p>Write scripts with local AI models through Ollama. Presets for YouTube scripts, scene breakdowns, image prompts and titles &amp; SEO. Start and stop Ollama with one click.</p></article>
+        <article class="card"><h3>🎥 AI Builder</h3><p>Script to full video: automatic scene detection, AI voiceover in many languages, and stock video or images from Pexels, Pixabay and Coverr.</p></article>
+        <article class="card"><h3>✂️ AI Shorts</h3><p>Turn long videos into short vertical clips with face-centered smart crop. The built-in downloader updates itself so it keeps working.</p></article>
+        <article class="card"><h3>💬 Auto Captions</h3><p>Whisper captions with word-level timing, or load your own .srt. Caption styles, animations, and Arabic / Urdu text support.</p></article>
+        <article class="card"><h3>🎞️ Editor</h3><p>Build videos from your images and audio with zoom effects, transitions and auto-fit timing. Export 1080p landscape or portrait.</p></article>
+        <article class="card"><h3>⚙️ Render queue</h3><p>Several videos at once with live progress. CPU or NVIDIA GPU rendering, light and dark theme, built-in update checker.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="alt">
+    <div class="wrap">
+      <h2>From script to video in four steps</h2>
+      <p class="sub">No video-editing experience needed.</p>
+      <ol class="steps">
+        <li><b>Write or paste a script</b><span>Generate one in AI Studio with a local AI model.</span></li>
+        <li><b>Choose voice &amp; footage</b><span>Pick an AI voice, captions and a resolution.</span></li>
+        <li><b>Click Build AI Video</b><span>SamVid finds footage, records the voiceover and adds captions.</span></li>
+        <li><b>Export</b><span>Get a finished video ready for YouTube, Shorts, Reels or TikTok.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <p class="sub">A quick look at the app.</p>
+      <div class="shots">
+        <figure><img loading="lazy" src="Ai_Studio00.png" alt="SamVid AI Studio tab with Ollama script writing" width="800" height="600"><figcaption>AI Studio</figcaption></figure>
+        <figure><img loading="lazy" src="Ai_Shorts00.png" alt="SamVid AI Shorts tab for creating short vertical videos" width="800" height="600"><figcaption>AI Shorts</figcaption></figure>
+        <figure><img loading="lazy" src="editor.png" alt="SamVid video editor tab" width="800" height="600"><figcaption>Editor</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>System requirements</h2>
+      <p class="sub">Runs on most modern Windows PCs.</p>
+      <table>
+        <thead><tr><th></th><th>Minimum</th><th>Recommended</th></tr></thead>
+        <tbody>
+          <tr><td>OS</td><td>Windows 10 (64-bit)</td><td>Windows 11</td></tr>
+          <tr><td>RAM</td><td>8 GB</td><td>16 GB</td></tr>
+          <tr><td>Disk</td><td>15 GB free</td><td>20 GB free</td></tr>
+          <tr><td>GPU</td><td>Not required</td><td>NVIDIA GPU for faster rendering and AI</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap" style="max-width:780px">
+      <h2>Frequently asked questions</h2>
+      <p class="sub">Quick answers before you download.</p>
+      <details><summary>What is SamVid?</summary><p>SamVid is a Windows desktop app that turns a script or a set of images into a finished video with AI voiceover, stock footage and automatic captions.</p></details>
+      <details><summary>Does SamVid need an internet connection?</summary><p>Internet is needed for setup, AI voiceover, stock media and the first caption run. AI script writing runs locally through Ollama.</p></details>
+      <details><summary>Which Windows versions are supported?</summary><p>Windows 10 and Windows 11, 64-bit. 8 GB RAM is the minimum and 16 GB is recommended.</p></details>
+      <details><summary>Why does Windows show a SmartScreen warning?</summary><p>The installer is not code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>.</p></details>
+      <details><summary>Do I need a GPU?</summary><p>No. An NVIDIA GPU makes rendering and local AI faster, but CPU rendering is supported.</p></details>
+      <details><summary>How do I get an activation key?</summary><p>The app shows a Machine ID on first launch. Send it to <a href="mailto:mazadiqbal85@gmail.com">mazadiqbal85@gmail.com</a> to receive your key.</p></details>
+    </div>
+  </section>
+
+  <section class="alt final">
+    <div class="wrap">
+      <h2>Ready to make your first AI video?</h2>
+      <p class="sub">Download the installer and get started in minutes.</p>
+      <a class="btn primary" href="https://github.com/samchuck12614/SamVideoEditor-Updates/releases/latest">⬇ Download SamVid for Windows</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © SamVid · <a href="https://github.com/samchuck12614/SamVideoEditor-Updates">GitHub</a> ·
+    <a href="https://github.com/samchuck12614/SamVideoEditor-Updates/issues">Support</a> ·
+    <a href="mailto:mazadiqbal85@gmail.com">Contact</a>
+  </div>
+</footer>
+</body>
+</html>

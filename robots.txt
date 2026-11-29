@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samchuck12614.github.io/SamVideoEditor-Updates/sitemap.xml
