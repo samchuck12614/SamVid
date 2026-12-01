@@ -76,11 +76,11 @@ Turn a script, images, or long YouTube video into finished videos with AI script
 
 | AI Script Lab | Viral Shorts |
 |:---:|:---:|
-| ![AI Script Lab](Ai_Studio00.png) | ![Viral Shorts](Ai_Shorts00.png) |
+| ![AI Script Lab](ai-studio.png) | ![Viral Shorts](Ai_Shorts00.png) |
 
 | Media Studio | Auto Video AI |
 |:---:|:---:|
-| ![Media Studio](editor.png) | ![Auto Video AI](ai_builder.png) |
+| ![Media Studio](editor.png) | ![Auto Video AI](Ai_Builder00.png) |
 
 ---
 
